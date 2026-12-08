@@ -77,4 +77,8 @@ normalization, synthetic investigations, and YARA-L authoring.
 [Project directory](PROJECTS.md) — earlier software, AI, data and security exercises,
 with their educational scope kept explicit.
 
+[Ciber Semanal](https://miguelcastu.github.io/ciber-semanal/) — every week I publish
+the cybersecurity and AI-security news I find most interesting (in Spanish, prepared
+with AI assistance), with one detection written in KQL, YARA-L, CQL and AQL.
+
 Reach me at [miguelcastu27@gmail.com](mailto:miguelcastu27@gmail.com).
